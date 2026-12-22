@@ -954,3 +954,127 @@ li {
     }
   
   }
+
+
+  /* Research Questions */
+
+.rq-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.rq-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eeeaf2;
+}
+
+.rq-item:last-child {
+  border-bottom: none;
+}
+
+.rq-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rq-content .item-number {
+  flex-shrink: 0;
+  margin: 0;
+  color: #9b7bb8;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rq-content h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: -0.2px;
+}
+
+.rq-related {
+  flex-shrink: 0;
+  font-size: 14px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.rq-related a {
+  color: #9167ad;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.rq-related a:hover {
+  text-decoration: underline;
+}
+
+.rq-ongoing {
+  color: #9b7bb8;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+  .rq-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 16px 0;
+  }
+
+  .rq-content {
+    align-items: baseline;
+  }
+
+  .rq-content h3 {
+    font-size: 16px;
+  }
+
+  .rq-related {
+    padding-left: 36px;
+    white-space: normal;
+  }
+}
+
+.research-points {
+  margin: 4px 0;
+  padding-left: 20px;
+}
+
+.research-points li {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+}
+
+.research-points li + li {
+  margin-top: 4px !important;
+}
+
+.research-points li p {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+}
+
+.research-points li p a {
+  display: inline !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: inherit !important;
+  font-size: inherit;
+  font-weight: 500;
+}
